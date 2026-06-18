@@ -1,0 +1,6 @@
+{
+  "name": "Rivon Creative Agency",
+  "description": "Premium graphic design agency offering branding, packaging, and digital design services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
